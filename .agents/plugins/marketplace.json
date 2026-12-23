@@ -1,0 +1,20 @@
+{
+  "name": "gbros-toolkit-skills",
+  "interface": {
+    "displayName": "GBros Toolkit Skills"
+  },
+  "plugins": [
+    {
+      "name": "gbros-toolkit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gbros-toolkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
