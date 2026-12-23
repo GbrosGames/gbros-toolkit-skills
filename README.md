@@ -1,10 +1,16 @@
 # GBros Toolkit Agent Skills
 
-Five free skills for **Codex** and **Claude Code** help you build editable Unity scenes with GBros Toolkit. Start with a path, plant its edges, connect generators or diagnose a scene that stopped updating. The plugin gives your agent instructions and examples. It does not install Unity, the Toolkit or an Editor connection.
+**[GBros Toolkit website](https://www.gbrosgames.com/toolkit/)** · [Install](#install-from-a-local-checkout) · [Choose a workflow](#choose-a-workflow) · [Browse the guides](plugins/gbros-toolkit/references/README.md) · [Update](#update-a-local-installation)
 
-**First public preview.** You need a licensed GBros Toolkit installation from the Unity Asset Store. We tested specific workflows in Unity 6000.7.0f1 and 6000.6.7f1 on Windows. Check [compatibility and known issues](docs/preview.md) before editing a project. Results depend on the installed products and the agent's access to Unity.
+Five free skills help **Codex** and **Claude Code** build editable Unity scenes with GBros Toolkit. Draw a path, plant its edges, connect generators or diagnose a scene that stopped updating.
 
-[Pick a task](#choose-a-workflow) · [Browse the guides](plugins/gbros-toolkit/references/README.md) · [Update](#update-a-local-installation)
+[![Watch the GBros Toolkit for Unity 6 promo on YouTube](https://i.ytimg.com/vi/r3DjojAWssA/maxresdefault.jpg)](https://www.youtube.com/watch?v=r3DjojAWssA)
+
+[▶ Watch *From spline to scene* on YouTube](https://www.youtube.com/watch?v=r3DjojAWssA)
+
+**Public preview.** You need a licensed GBros Toolkit installation from the Unity Asset Store. The plugin provides instructions and examples. It does not install Unity, the Toolkit or an Editor connection.
+
+We tested specific workflows on Windows with Unity 6000.7.0f1 and 6000.6.7f1. Check [compatibility and known issues](docs/preview.md) before editing a project. Results depend on the installed products and the agent's access to Unity.
 
 ## Install from a local checkout
 
