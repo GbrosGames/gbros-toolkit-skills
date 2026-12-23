@@ -1,9 +1,9 @@
 ---
 name: gbros-toolkit-workflow
-description: Plan and compose editable Unity scenes with the installed GBros Toolkit. Use for Intro Hub setup, missing Inspector controls, product discovery, component selection, provider choices, seed control, joined spline endpoints, courtyard cutouts, weighted plots, settlement fences and gates, metaball volumes, runtime sculpting, procedural rocks, trees and crystals, boolean wall openings, window trim, doorways, coordinated wall height, hip roofs, paths over uneven ground, surface material overrides, spline decals and wiring linked generators. Skip unrelated Unity work and Toolkit extension development.
+description: Plan and compose editable Unity scenes with the installed Gbros Toolkit. Use for Intro Hub setup, missing Inspector controls, product discovery, component selection, provider choices, seed control, joined spline endpoints, courtyard cutouts, weighted plots, settlement fences and gates, metaball volumes, runtime sculpting, procedural rocks, trees and crystals, boolean wall openings, window trim, doorways, coordinated wall height, hip roofs, paths over uneven ground, surface material overrides, spline decals and wiring linked generators. Skip unrelated Unity work and Toolkit extension development.
 ---
 
-# Build an editable GBros workflow
+# Build an editable Gbros workflow
 
 Start with the change the designer wants to make after delivery. Identify the authored control, the operation that consumes it and the visible result that should change. Respect existing art direction, custom tools and the requested level of access.
 

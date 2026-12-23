@@ -1,15 +1,15 @@
 {
   "name": "gbros-toolkit",
   "version": "0.1.0-alpha.141",
-  "description": "Use installed GBros Toolkit components to build and review editable procedural environments in Unity.",
+  "description": "Use installed Gbros Toolkit components to build and review editable procedural environments in Unity.",
   "author": {
     "name": "GbrosGames"
   },
   "skills": "./skills/",
   "interface": {
-    "displayName": "GBros Toolkit",
+    "displayName": "Gbros Toolkit",
     "shortDescription": "Build editable procedural Unity scenes",
-    "longDescription": "Use installed GBros Toolkit components to build and review editable procedural environments in Unity.",
+    "longDescription": "Use installed Gbros Toolkit components to build and review editable procedural environments in Unity.",
     "developerName": "GbrosGames",
     "category": "Productivity"
   }

@@ -1,6 +1,6 @@
 {
   "name": "gbros-toolkit-skills",
-  "description": "GBros Toolkit skills for Unity",
+  "description": "Gbros Toolkit skills for Unity",
   "owner": {
     "name": "GbrosGames"
   },
@@ -8,7 +8,7 @@
     {
       "name": "gbros-toolkit",
       "source": "./plugins/gbros-toolkit",
-      "description": "Use installed GBros Toolkit components to build and review editable procedural environments in Unity.",
+      "description": "Use installed Gbros Toolkit components to build and review editable procedural environments in Unity.",
       "category": "productivity"
     }
   ]

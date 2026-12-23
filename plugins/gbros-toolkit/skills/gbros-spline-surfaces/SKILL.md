@@ -1,6 +1,6 @@
 ---
 name: gbros-spline-surfaces
-description: Build or repair GBros Unity surfaces from spline outlines, including path ribbons, rivers and waterfalls, bridge decks, straight skeleton roofs, raised platforms, rocky shorelines, cliff rims and details attached to an editable boundary. Use for banked paths, gaps, recessed fills or edges that stay behind after an edit.
+description: Build or repair Gbros Unity surfaces from spline outlines, including path ribbons, rivers and waterfalls, bridge decks, straight skeleton roofs, raised platforms, rocky shorelines, cliff rims and details attached to an editable boundary. Use for banked paths, gaps, recessed fills or edges that stay behind after an edit.
 ---
 
 # Fit a surface and its edge to one outline

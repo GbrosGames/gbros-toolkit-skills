@@ -1,6 +1,6 @@
 # First preview
 
-Use this companion with an installed GBros Toolkit project. Start in a copy or commit the current scene first. Keep generated output separate from your authored controls and ask the agent to demonstrate one edit, undo and reopen before depending on the result.
+Use this companion with an installed Gbros Toolkit project. Start in a copy or commit the current scene first. Keep generated output separate from your authored controls and ask the agent to demonstrate one edit, undo and reopen before depending on the result.
 
 ## Compatibility
 

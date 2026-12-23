@@ -1,9 +1,9 @@
 ---
 name: gbros-scene-diagnostics
-description: Diagnose a GBros Toolkit Unity scene with stale, missing, duplicated or expensive output. Use for Core Executable Diagnostics, provider bindings, regeneration loops, memory warnings, visual errors and Play Mode, player or reopen regressions.
+description: Diagnose a Gbros Toolkit Unity scene with stale, missing, duplicated or expensive output. Use for Core Executable Diagnostics, provider bindings, regeneration loops, memory warnings, visual errors and Play Mode, player or reopen regressions.
 ---
 
-# Diagnose a GBros scene
+# Diagnose a Gbros scene
 
 **Record the failing state before running diagnostics.** A run executes the target and can refresh stale geometry. For read-only reviews, inspect existing evidence and skip execution. Otherwise reproduce in a safe copy. Identify one edit, the output that should follow it and a neighbor that must stay fixed. [Check the installation](../../references/discovery.md) before assuming a component exists.
 

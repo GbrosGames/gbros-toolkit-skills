@@ -1,6 +1,6 @@
 ---
 name: gbros-foliage
-description: Grow grass, wildflowers or dense ground cover in Unity with GBros Foliage. Use for spline verges, planting on painted texture layers, filtering plant points by coverage, adding wind or trampling, and diagnosing missing blades or persistent footprints.
+description: Grow grass, wildflowers or dense ground cover in Unity with Gbros Foliage. Use for spline verges, planting on painted texture layers, filtering plant points by coverage, adding wind or trampling, and diagnosing missing blades or persistent footprints.
 ---
 
 # Grow editable ground cover

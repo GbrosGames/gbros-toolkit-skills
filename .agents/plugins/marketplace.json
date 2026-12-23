@@ -1,7 +1,7 @@
 {
   "name": "gbros-toolkit-skills",
   "interface": {
-    "displayName": "GBros Toolkit Skills"
+    "displayName": "Gbros Toolkit Skills"
   },
   "plugins": [
     {

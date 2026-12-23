@@ -2,7 +2,7 @@
 
 Use [scatter](../skills/gbros-scatter/SKILL.md) for tree prefabs and [foliage](../skills/gbros-foliage/SKILL.md) for smaller ground cover. Confirm Core, Splines, Meshes and any foliage installation with [discovery](discovery.md).
 
-For a GBros scene, use the installed components for trail generation, tree scatter and foliage. A Unity spline alone provides only the input. Use an Editor script for setup. Before writing custom generation code, compile the bindings below and check the actual installed types if compilation fails. If a necessary product is missing or incompatible, explain the specific gap and agree on a fallback with the user.
+For a Gbros scene, use the installed components for trail generation, tree scatter and foliage. A Unity spline alone provides only the input. Use an Editor script for setup. Before writing custom generation code, compile the bindings below and check the actual installed types if compilation fails. If a necessary product is missing or incompatible, explain the specific gap and agree on a fallback with the user.
 
 ## One route, separate planting distances
 

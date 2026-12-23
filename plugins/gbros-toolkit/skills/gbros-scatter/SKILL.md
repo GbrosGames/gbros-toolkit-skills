@@ -1,6 +1,6 @@
 ---
 name: gbros-scatter
-description: Place GBros prefab markers, props or tree prefabs along a Unity spline, keep forest paths clear, exclude points around an obstacle, or diagnose scatter that drifts, overlaps or stays behind when the route changes. Use for placement, elevation bands, attribute filters and GPU instancing of repeated prefab meshes. Leave surface generation to the spline surfaces workflow.
+description: Place Gbros prefab markers, props or tree prefabs along a Unity spline, keep forest paths clear, exclude points around an obstacle, or diagnose scatter that drifts, overlaps or stays behind when the route changes. Use for placement, elevation bands, attribute filters and GPU instancing of repeated prefab meshes. Leave surface generation to the spline surfaces workflow.
 ---
 
 # Place markers on an editable route

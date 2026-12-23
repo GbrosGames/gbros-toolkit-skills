@@ -4,7 +4,7 @@ Use the installed sample to check the actual provider settings. A provider belon
 
 | Designer’s intent | Starting point | Tradeoff and local check |
 |---|---|---|
-| Move knots directly | Author a Unity `SplineContainer` and bind a GBros consumer to that boundary | Preserves hand edits. Check which spline the consumer reads and avoid generators that overwrite the authored container. |
+| Move knots directly | Author a Unity `SplineContainer` and bind a Gbros consumer to that boundary | Preserves hand edits. Check which spline the consumer reads and avoid generators that overwrite the authored container. |
 | Derive a path from points or a shape | Splines `SplineFromPointsComponent` with a point provider in `Source` and a dedicated target resolved by `OutputContainer` | Edit the source. Generation replaces target content. In `Samples/02_BuildSplineFromPoints`, inspect `Prefabs/Star.prefab`. Check the populated spline’s knot count, closure and position after execution. |
 | Join spline endpoints | Splines `SplineKnotConstraintComponent` | Check [joined paths](plots.md) for driver direction and world alignment. |
 | Divide an area around a courtyard | Splines `SplineBooleanOperationsComponent` then `SplineDistributionComponent` | Verify [plot coverage](plots.md) after changing a weight or moving a hole. |
